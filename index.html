@@ -91,12 +91,12 @@
   }
   .nav-inner{
     display:flex; align-items:center; justify-content:space-between;
-    padding:16px 32px; max-width:1180px; margin:0 auto;
+    padding:10px 32px; max-width:1180px; margin:0 auto;
   }
   .logo-group{ display:flex; align-items:center; gap:12px; }
   .logo-mark{
-    width:42px; height:42px;
-    border-radius:8px;
+    width:26px; height:26px;
+    border-radius:6px;
     background: var(--navy);
     display:flex; align-items:center; justify-content:center;
     font-family: var(--font-mono);
@@ -373,16 +373,14 @@
   }
 
   /* ---------- Responsive ---------- */
-  @media (max-width: 880px){
-    .service-bands{ grid-template-columns:1fr; }
-    .band.interior{ border-right:none; border-bottom:1px dashed var(--paper-line); }
-  }
   @media (max-width: 620px){
-    nav.main-nav{ display:none; }
-    .nav-toggle{ display:flex; }
-    .nav-inner{ padding:14px 20px; }
-    .band{ padding:44px 24px 50px; }
-  }
+  .service-bands{ grid-template-columns:1fr; }
+  .band.interior{ border-right:none; border-bottom:1px dashed var(--paper-line); }
+  nav.main-nav{ display:none; }
+  .nav-toggle{ display:flex; }
+  .nav-inner{ padding:6px 20px; }
+  .band{ padding:44px 24px 50px; }
+}
 
 </style>
 </head>
@@ -391,7 +389,7 @@
 <header class="site-header">
   <div class="nav-inner">
     <a href="#top" class="logo-group">
-    <img src="assets/ikprojlogo1.jpeg" style="border-radius: 15px; height: 100px;" />
+    <img src="assets/ikprojlogo.jpeg" style="border-radius: 15px; height: 60px; width: 60px;" />
     </a>
     <nav class="main-nav">
       <ul>
@@ -412,7 +410,7 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container hero-inner">
-      <div class="hero-logo-mark reveal"><img src="assets/ikprojlogo1.jpeg" style="border-radius: 15px;"></div>
+      <div class="hero-logo-mark reveal"><img src="assets/ikprojlogo1.jpeg" style="border-radius: 15px; "></div>
       <div class="hero-slogan reveal">Build Better. Live Smarter.</div>
 
       <div class="hero-dim-line reveal">
